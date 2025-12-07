@@ -1,0 +1,359 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: unset;
+}
+
+header{
+    background: rgba(245, 30, 184, 0.9);
+    height: 15vh;
+    font-family: arial;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0% 0%;
+    color: #fff;
+}
+
+
+.center-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title_searchbar, 
+.cart_user_account{
+    margin-left: 10%;
+}
+
+.title_searchbar ul{
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 700;
+    margin-left: 5%;
+    white-space: nowrap;
+}
+
+ul{
+    list-style-type: none;
+}
+a{
+    color: unset;
+    text-decoration: none;
+}
+
+.title_searchbar form{
+    margin-left: 40%;
+    align-items: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.title_searchbar input[type="text"]{
+    border-radius: 5px;
+    width: 18em; 
+}
+
+.title_searchbar input::placeholder{
+    color: #000000;
+}
+
+.title_searchbar input[placeholder="Search"]{
+    font-family: 'Inter';
+    font-style: normal;
+    font-size: 1.5rem;
+    padding: 1%;
+    border: unset;
+}
+
+.title_searchbar button{
+    position: absolute;
+    right: 0%;
+    font-size: 2rem;
+    color: #10db32;
+    /* border: unset; */
+    /* background-color: unset; */
+}
+
+.fa-user-plus{
+    padding: 2%;
+    font-size: 3rem;
+    /* margin-left: 10%; */
+}
+.remove-text-decoration{
+    text-decoration: none;
+}
+
+.main_menu{
+    height: 35%;
+    width: 100%;
+    display: flex;
+    padding: 1%;
+}
+
+.main_menu ul{
+    display: flex;
+    width: 100%;
+    margin: 0%;
+    padding: 0%;
+    justify-content: center; /*justing to align center along the main axis*/
+}
+
+.color-white1{
+    color: white;
+}
+
+.bgcolor-black{
+    background-color: black;
+}
+
+.main_menu a{
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 1em;
+    margin-right: 5.5em;
+}
+.main_menu ul a:hover{
+    color: aqua;
+}
+.form{
+    width: 250px;
+    height: 380px;
+    background: linear-gradient(to top, rgba(87, 209, 234, 0.8)50%, rgba(87, 209, 234, 0.8)50%);
+    position:absolute;
+    top: 150px;
+    left: 870px;
+    border-radius: 10px;
+    padding: 25px;
+}
+.form h2{
+    width: 200px;
+    font-family: arial;
+    text-align: center;
+    color: #fff;
+    font-size: 18px;
+    background-color: #ff7200;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 8px;
+}
+.form input{
+    width: 220px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid #ff7200;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    color: #0d0f0e;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: 'arial';
+}
+.form input:focus{
+    outline: none;
+}
+::placeholder{
+    color: #fff;
+    font-family: arial;
+}
+.btnn{
+    width: 200px;
+    height: 25px;
+    background-color: #ff7200;
+    border: none;
+    margin-top: 30px;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    color:#fff;
+    transition: 0.4s ease;
+}
+.btnn:hover{
+    background: #fff;
+    color: #ff7200;
+}
+.btnn a{
+    text-decoration: none;
+    font-weight: bold;
+}
+.form .link{
+    font-family: arial;
+    font-size: 15px;
+    padding-top: 20px;
+    text-align: center;
+}
+.form .link a{
+    text-decoration: none;
+    color:#ff7200;
+}
+.form .link a:hover{
+    color: #fff;
+}
+.liw{
+    padding-top: 15px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+.note{
+    text-align: left;
+    font-size: 14px;
+    font-family: Arial;
+    font-style: italic;
+    color: #2d058d;
+}
+.form1{
+    width: 400px;
+    height: 95px;
+    background: #555;
+    position: absolute;
+    top: 100px;
+    align-items: center;
+    color: #fff;
+    margin-left: 15px;
+}
+.perso{
+    background-color: #ff7200;
+    color: #fff;
+    height: 50px;
+    margin-top: 50px;
+    width: 400px;
+    margin-left: 15px;
+}
+.btn .a{
+    text-decoration: none;
+    color: #2d058d;
+}
+.tools01_img_src{
+    align-items: center;
+    flex: auto;
+}
+.menu-museum-program
+{
+    display: none;
+}
+.main_menu ul li:hover .menu-museum-program
+{
+    display: block;
+    position: absolute;
+    background: rgba(245, 30, 184, 0.9);
+    margin-top: 5px;
+    margin-left: -15px;
+}
+.main_menu ul li:hover .menu-museum-program ul
+{
+    display: block;
+    margin: 10px;
+}
+.main_menu ul li:hover .menu-museum-program li
+{
+    width: 200px;
+    padding: 10px;
+    border-bottom: 1px dotted #fff;
+    border-radius: 0px;
+    text-align: left;
+    font-size: medium;
+    font-family: Arial;
+}
+.main_menu ul li :last-child
+{
+    border-bottom: none;
+}
+.main_menu ul li a:hover
+{
+    color: #fff;
+}
+
+.menu-museum-program2
+{
+    display: none;
+}
+.main_menu ul li:hover .menu-museum-program2
+{
+    display: block;
+    position: absolute;
+    background: rgba(245, 30, 184, 0.9);
+    margin-top: 5px;
+    margin-left: -15px;
+}
+.main_menu ul li:hover .menu-museum-program2 ul
+{
+    display: block;
+    margin: 10px;
+}
+.main_menu ul li:hover .menu-museum-program2 li
+{
+    width: 150px;
+    padding: 15px;
+    border-bottom: 1px dotted #fff;
+    border-radius: 0px;
+    text-align: left;
+    font-size: medium;
+    font-family: Arial;
+    white-space: nowrap;
+}
+.menu-museum-program2 ul li :last-child
+{
+    border-bottom: none;
+}
+.main_menu ul li a:hover
+{
+    color: #5500ff;
+}
+
+.menu-museum-program3
+{
+    display: none;
+}
+.main_menu ul li:hover .menu-museum-program3
+{
+    display: block;
+    position: absolute;
+    background: rgba(245, 30, 184, 0.9);
+    margin-top: 5px;
+    margin-left: 15px;
+}
+.main_menu ul li:hover .menu-museum-program3 ul
+{
+    display: block;
+    margin: 10px;
+}
+.main_menu ul li:hover .menu-museum-program3 li
+{
+    width: 200px;
+    padding: 15px;
+    border-bottom: 1px dotted #fff;
+    border-radius: 0px;
+    text-align: left;
+    font-size: medium;
+    font-family: Arial;
+    white-space: nowrap;
+}
+.menu-museum-program3 ul li :last-child
+{
+    border-bottom: none;
+}
+.menu-museum-program3 ul li a:hover
+{
+    color: #059616;
+}
+.footer-one1{
+    width: 1260px;
+    background-color: rgb(119, 122, 122);
+    color: #fff;
+    text-align: center;
+    font-size: small;
+    box-shadow: #fff;
+    margin-bottom: 0px;
+    cursor: pointer;
+    
+}
+.rotateMe .img{
+    animation:reverse 1s;
+}
